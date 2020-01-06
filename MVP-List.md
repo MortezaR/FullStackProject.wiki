@@ -14,6 +14,6 @@ Users can accept and decline friend requests
 5. Comments/posting on each others’ walls (04/11/2018, 1 day)
 Users can post to their timelines
 Users can see their own or their friends timelines
-6. News Feed (04/12/2018, 1 day)
+6. News Feed 
 Gives a feed that is similar to the wall, but is an assortment of posts from friends
-7. Production README (04/13/2018, 0.5 days)
+7. Production README 
