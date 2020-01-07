@@ -24,14 +24,14 @@
 `id` | integer | not null, primary key
 `sender_id` | integer | not null
 `receiver_id` | integer | not null
-`replyTo_id` | integer | 
+`reply_to_id` | integer | 
 `body` | text | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 * sender_id references users
 * receiver_id references users
-* replyTo_id references posts
+* reply_to_id references posts
 ------
 
 ### `photos`
