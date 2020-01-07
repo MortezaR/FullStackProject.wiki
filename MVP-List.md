@@ -1,3 +1,5 @@
+This is a clone of facebook, which was a clone of myspace hence this is called myFace.
+
 1. Hosting on Heroku (01/06/2020)
 2. New account creation, login, and guest/demo login (01/08/2020, 2 days)
 Users can sign up, sign in, log out
