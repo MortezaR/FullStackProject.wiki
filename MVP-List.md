@@ -7,11 +7,11 @@ Users can't use any features without logging in
 Users can input facts about themselves
 Users can edit facts about themselves
 Users can look at the profiles of their friends
-4. Friending (04/10/2018, 2 days)
+4. Friending 
 Users can send friend requests to other Users
 Users can unfriend current friends
 Users can accept and decline friend requests
-5. Comments/posting on each others’ walls (04/11/2018, 1 day)
+5. Comments/posting on each others’ walls
 Users can post to their timelines
 Users can see their own or their friends timelines
 6. News Feed 
