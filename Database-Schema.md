@@ -60,7 +60,7 @@
 * friend_id references users
 ------
 
-### `friendRequests`
+### `friend_requests`
 **Column Name** | **Data Type** | **Details**
 --- | --- | ---
 `id` | integer | not null, primary key
