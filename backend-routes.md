@@ -21,6 +21,8 @@
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
 
-likes
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+## FriendRequests
+
+* 'GET /api/users/:user_id/request` - get all friend requests for specific user
+* `POST /api/users/:user_id/request/:friend_id` - send a friend request
+* `DELETE /api/users/:user_id/request/:friend_id` - delete a friend request
