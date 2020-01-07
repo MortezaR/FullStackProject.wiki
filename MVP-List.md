@@ -19,3 +19,7 @@ This is a clone of facebook, which was a clone of myspace hence this is called m
 ### 6. News Feed 
 * Gives a feed that is similar to the wall, but is an assortment of posts from friends
 ### 7. Production README 
+
+
+
+[Home](https://github.com/MortezaR/FullStackProject/wiki)
