@@ -71,3 +71,7 @@
 
 * user_id references users
 * friend_id references users
+------
+
+
+[Home](https://github.com/MortezaR/FullStackProject/wiki)
