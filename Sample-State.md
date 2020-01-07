@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     posts: {
@@ -45,3 +46,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
