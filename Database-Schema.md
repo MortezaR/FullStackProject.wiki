@@ -8,6 +8,8 @@
 `email` | string | not null, indexed, unique
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
+`first_name` | string | not null
+`last_name` | string | not null
 `current_city` | string |
 `work_place` | string |
 `relationship_status` | string | includes {single, not single}
