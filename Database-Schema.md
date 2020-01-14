@@ -24,8 +24,8 @@
 **Column Name** | **Data Type** | **Details**
 --- | --- | ---
 `id` | integer | not null, primary key
-`sender_id` | integer | not null
-`receiver_id` | integer | not null
+`sender_id` | integer | not null, indexed 
+`receiver_id` | integer | not null, indexed
 `reply_to_id` | integer | 
 `body` | text | not null
 `created_at` | datetime | not null
@@ -34,6 +34,8 @@
 * sender_id references users
 * receiver_id references users
 * reply_to_id references posts
+* index on sender_id, unique: true
+* index on reciever_id, unique: true
 ------
 
 ### `photos`
